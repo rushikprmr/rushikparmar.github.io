@@ -1,1 +1,1 @@
-# rushikparmar.github.io
+# rushikparmar
